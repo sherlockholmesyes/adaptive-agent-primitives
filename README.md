@@ -21,6 +21,7 @@ This repository is intentionally neutral and public-safe:
 ## Quick Start
 
 ```bash
+python -m pip install -e .
 python -m unittest discover -s tests
 ```
 
